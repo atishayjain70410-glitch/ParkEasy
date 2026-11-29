@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkEasy | Smart Parking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-square-parking"></i>
+            </div>
+            <div>
+                <h2>ParkEasy</h2>
+                <span>SMART PARKING</span>
+            </div>
+        </div>
+
+        <p class="sidebar-label">MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-item active">
+                <i class="fa-solid fa-house"></i>
+                <span>Overview</span>
+            </a>
+
+            <a href="#find-parking" class="nav-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Find Parking</span>
+            </a>
+
+            <a href="#bookings" class="nav-item">
+                <i class="fa-solid fa-calendar-check"></i>
+                <span>My Bookings</span>
+            </a>
+
+            <a href="#parking-lots" class="nav-item">
+                <i class="fa-solid fa-square-parking"></i>
+                <span>Parking Lots</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-help">
+                <div class="help-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h4>Safe & Secure</h4>
+                <p>Your parking experience is protected with ParkEasy.</p>
+                <a href="#settings">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <a href="#profile" class="sidebar-user">
+                <div class="avatar">AJ</div>
+                <div class="user-details">
+                    <strong>Atishay Jain</strong>
+                    <span>Driver Account</span>
+                </div>
+                <i class="fa-solid fa-ellipsis"></i>
+            </a>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div class="topbar-left">
+                <div class="breadcrumb">
+                    <span>ParkEasy</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <strong>Dashboard</strong>
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <div class="top-search">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="search" placeholder="Search parking, locations...">
+                    <span class="search-shortcut">⌘ K</span>
+                </div>
+
+                <button class="icon-button notification-button" aria-label="Notifications">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <a href="#profile" class="topbar-profile">
+                    <div class="avatar small-avatar">AJ</div>
+                    <div>
+                        <strong>Atishay</strong>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                </a>
+            </div>
+        </header>
+
+        <!-- ================= DASHBOARD ================= -->
+        <section class="page-section" id="dashboard">
+
+            <div class="welcome-section">
+                <div>
+                    <p class="eyebrow">SATURDAY, NOVEMBER 29</p>
+                    <h1>Good afternoon, Atishay <span>👋</span></h1>
+                    <p class="page-subtitle">
+                        Find your perfect parking spot and get moving.
+                    </p>
+                </div>
+
+                <a href="#find-parking" class="primary-button">
+                    <i class="fa-solid fa-plus"></i>
+                    Find Parking
+                </a>
+            </div>
+
+            <!-- STAT CARDS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon teal-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <span class="stat-tag positive">This month</span>
+                    </div>
+                    <h2>12</h2>
+                    <p>Total Bookings</p>
+                    <span class="stat-foot">Parking sessions completed</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon sand-icon">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <span class="stat-tag">Monthly</span>
+                    </div>
+                    <h2>₹1,240</h2>
+                    <p>Total Spent</p>
+                    <span class="stat-foot">Your parking expenses</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon green-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <span class="stat-tag positive">Active</span>
+                    </div>
+                    <h2>2.5 hrs</h2>
+                    <p>Parking Duration</p>
+                    <span class="stat-foot">Average session duration</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <div class="stat-icon purple-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="stat-tag positive">Excellent</span>
+                    </div>
+                    <h2>4.9</h2>
+                    <p>Your Rating</p>
+                    <span class="stat-foot">Driver satisfaction score</span>
+                </div>
+
+            </div>
+
+            <!-- DASHBOARD CONTENT -->
+            <div class="dashboard-grid">
+
+                <!-- RECENT BOOKINGS -->
+                <div class="panel recent-bookings-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Recent Bookings</h3>
+                            <p>Your latest parking activity</p>
+                        </div>
+                        <a href="#bookings" class="text-link">
+                            View all <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="booking-list">
+
+                        <div class="booking-item">
+                            <div class="booking-location-icon">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <div class="booking-info">
+                                <strong>City Centre Parking</strong>
+                                <span><i class="fa-solid fa-location-dot"></i> Sector 29, Gurgaon</span>
+                                <small>Today · 10:30 AM – 12:30 PM</small>
+                            </div>
+                            <div class="booking-right">
+                                <strong>₹80</strong>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="booking-item">
+                            <div class="booking-location-icon sand-bg">
+                                <i class="fa-solid fa-train"></i>
+                            </div>
+                            <div class="booking-info">
+                                <strong>Metro Station Parking</strong>
+                                <span><i class="fa-solid fa-location-dot"></i> Huda City Centre</span>
+                                <small>Yesterday · 4:00 PM – 6:00 PM</small>
+                            </div>
+                            <div class="booking-right">
+                                <strong>₹60</strong>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="booking-item">
+                            <div class="booking-location-icon purple-bg">
+                                <i class="fa-solid fa-city"></i>
+                            </div>
+                            <div class="booking-info">
+                                <strong>Business Hub Parking</strong>
+                                <span><i class="fa-solid fa-location-dot"></i> Cyber City, Gurgaon</span>
+                                <small>Nov 26 · 11:00 AM – 1:00 PM</small>
+                            </div>
+                            <div class="booking-right">
+                                <strong>₹120</strong>
+                                <span class="status-badge completed">Completed</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- QUICK ACTIONS -->
+                <div class="panel quick-actions-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Quick Actions</h3>
+                            <p>Get things done faster</p>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+
+                        <a href="#find-parking" class="quick-action">
+                            <div class="quick-action-icon teal-icon">
+                                <i class="fa-solid fa-search"></i>
+                            </div>
+                            <div>
+                                <strong>Find Parking</strong>
+                                <span>Search nearby spots</span>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square action-arrow"></i>
+                        </a>
+
+                        <a href="#bookings" class="quick-action">
+                            <div class="quick-action-icon sand-icon">
+                                <i class="fa-solid fa-calendar"></i>
+                            </div>
+                            <div>
+                                <strong>My Bookings</strong>
+                                <span>View reservations</span>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square action-arrow"></i>
+                        </a>
+
+                        <a href="#profile" class="quick-action">
+                            <div class="quick-action-icon purple-icon">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+                            <div>
+                                <strong>My Profile</strong>
+                                <span>Manage your account</span>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square action-arrow"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- POPULAR PARKING -->
+            <div class="panel popular-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>Popular Parking Spots</h3>
+                        <p>Most preferred parking locations</p>
+                    </div>
+                    <a href="#find-parking" class="text-link">Explore all <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="parking-card-grid">
+
+                    <article class="parking-card">
+                        <div class="parking-card-image city-image">
+                            <span class="image-badge"><i class="fa-solid fa-star"></i> 4.8</span>
+                            <span class="available-badge">18 spots available</span>
+                        </div>
+                        <div class="parking-card-body">
+                            <h4>City Centre Parking</h4>
+                            <p><i class="fa-solid fa-location-dot"></i> Sector 29, Gurgaon</p>
+                            <div class="parking-card-footer">
+                                <div><strong>₹40</strong><span>/hour</span></div>
+                                <a href="#slot-booking" class="small-book-button">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="parking-card">
+                        <div class="parking-card-image metro-image">
+                            <span class="image-badge"><i class="fa-solid fa-star"></i> 4.6</span>
+                            <span class="available-badge">12 spots available</span>
+                        </div>
+                        <div class="parking-card-body">
+                            <h4>Metro Station Parking</h4>
+                            <p><i class="fa-solid fa-location-dot"></i> Huda City Centre</p>
+                            <div class="parking-card-footer">
+                                <div><strong>₹30</strong><span>/hour</span></div>
+                                <a href="#slot-booking" class="small-book-button">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="parking-card">
+                        <div class="parking-card-image business-image">
+                            <span class="image-badge"><i class="fa-solid fa-star"></i> 4.9</span>
+                            <span class="available-badge">25 spots available</span>
+                        </div>
+                        <div class="parking-card-body">
+                            <h4>Business Hub Parking</h4>
+                            <p><i class="fa-solid fa-location-dot"></i> Cyber City, Gurgaon</p>
+                            <div class="parking-card-footer">
+                                <div><strong>₹60</strong><span>/hour</span></div>
+                                <a href="#slot-booking" class="small-book-button">Book Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ================= FIND PARKING ================= -->
+        <section class="page-section" id="find-parking">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE LOCATIONS</p>
+                    <h1>Find Parking</h1>
+                    <p class="page-subtitle">Discover available parking spaces around you.</p>
+                </div>
+            </div>
+
+            <div class="search-filter-panel">
+                <div class="parking-search-field">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <label>Location</label>
+                        <input type="text" placeholder="Enter location or area">
+                    </div>
+                </div>
+
+                <div class="parking-search-field">
+                    <i class="fa-solid fa-calendar"></i>
+                    <div>
+                        <label>Date</label>
+                        <input type="date">
+                    </div>
+                </div>
+
+                <div class="parking-search-field">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <label>Arrival Time</label>
+                        <input type="time">
+                    </div>
+                </div>
+
+                <button class="primary-button">
+                    <i class="fa-solid fa-search"></i> Search
+                </button>
+            </div>
+
+            <div class="filter-toolbar">
+                <div>
+                    <span class="results-label">6 parking locations found</span>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-button active">All</button>
+                    <button class="filter-button">Available</button>
+                    <button class="filter-button"><i class="fa-solid fa-arrow-down-wide-short"></i> Price</button>
+                    <button class="filter-button"><i class="fa-solid fa-star"></i> Rating</button>
+                </div>
+            </div>
+
+            <div class="parking-card-grid large-grid">
+
+                <article class="parking-card">
+                    <div class="parking-card-image city-image">
+                        <span class="image-badge"><i class="fa-solid fa-star"></i> 4.8</span>
+                        <span class="available-badge">18 spots available</span>
+                    </div>
+                    <div class="parking-card-body">
+                        <h4>City Centre Parking</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> Sector 29, Gurgaon</p>
+                        <div class="parking-details">
+                            <span><i class="fa-solid fa-car"></i> Car & Bike</span>
+                            <span><i class="fa-solid fa-shield"></i> Secure</span>
+                        </div>
+                        <div class="parking-card-footer">
+                            <div><strong>₹40</strong><span>/hour</span></div>
+                            <a href="#slot-booking" class="small-book-button">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="parking-card">
+                    <div class="parking-card-image metro-image">
+                        <span class="image-badge"><i class="fa-solid fa-star"></i> 4.6</span>
+                        <span class="available-badge">12 spots available</span>
+                    </div>
+                    <div class="parking-card-body">
+                        <h4>Metro Station Parking</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> Huda City Centre</p>
+                        <div class="parking-details">
+                            <span><i class="fa-solid fa-car"></i> Car & Bike</span>
+                            <span><i class="fa-solid fa-shield"></i> Secure</span>
+                        </div>
+                        <div class="parking-card-footer">
+                            <div><strong>₹30</strong><span>/hour</span></div>
+                            <a href="#slot-booking" class="small-book-button">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="parking-card">
+                    <div class="parking-card-image business-image">
+                        <span class="image-badge"><i class="fa-solid fa-star"></i> 4.9</span>
+                        <span class="available-badge">25 spots available</span>
+                    </div>
+                    <div class="parking-card-body">
+                        <h4>Business Hub Parking</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> Cyber City, Gurgaon</p>
+                        <div class="parking-details">
+                            <span><i class="fa-solid fa-car"></i> Car & Bike</span>
+                            <span><i class="fa-solid fa-shield"></i> Secure</span>
+                        </div>
+                        <div class="parking-card-footer">
+                            <div><strong>₹60</strong><span>/hour</span></div>
+                            <a href="#slot-booking" class="small-book-button">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="parking-card">
+                    <div class="parking-card-image city-image">
+                        <span class="image-badge"><i class="fa-solid fa-star"></i> 4.7</span>
+                        <span class="available-badge">9 spots available</span>
+                    </div>
+                    <div class="parking-card-body">
+                        <h4>Downtown Parking</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> MG Road, Gurgaon</p>
+                        <div class="parking-details">
+                            <span><i class="fa-solid fa-car"></i> Car & Bike</span>
+                            <span><i class="fa-solid fa-shield"></i> Secure</span>
+                        </div>
+                        <div class="parking-card-footer">
+                            <div><strong>₹50</strong><span>/hour</span></div>
+                            <a href="#slot-booking" class="small-book-button">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="parking-card">
+                    <div class="parking-card-image metro-image">
+                        <span class="image-badge"><i class="fa-solid fa-star"></i> 4.5</span>
+                        <span class="available-badge">15 spots available</span>
+                    </div>
+                    <div class="parking-card-body">
+                        <h4>Green Plaza Parking</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> Sector 14, Gurgaon</p>
+                        <div class="parking-details">
+                            <span><i class="fa-solid fa-car"></i> Car & Bike</span>
+                            <span><i class="fa-solid fa-shield"></i> Secure</span>
+                        </div>
+                        <div class="parking-card-footer">
+                            <div><strong>₹35</strong><span>/hour</span></div>
+                            <a href="#slot-booking" class="small-book-button">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="parking-card">
+                    <div class="parking-card-image business-image">
+                        <span class="image-badge"><i class="fa-solid fa-star"></i> 4.8</span>
+                        <span class="available-badge">21 spots available</span>
+                    </div>
+                    <div class="parking-card-body">
+                        <h4>Central Mall Parking</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> Sohna Road, Gurgaon</p>
+                        <div class="parking-details">
+                            <span><i class="fa-solid fa-car"></i> Car & Bike</span>
+                            <span><i class="fa-solid fa-shield"></i> Secure</span>
+                        </div>
+                        <div class="parking-card-footer">
+                            <div><strong>₹45</strong><span>/hour</span></div>
+                            <a href="#slot-booking" class="small-book-button">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ================= MY BOOKINGS ================= -->
+        <section class="page-section" id="bookings">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">YOUR PARKING ACTIVITY</p>
+                    <h1>My Bookings</h1>
+                    <p class="page-subtitle">Manage and track your parking reservations.</p>
+                </div>
+                <a href="#find-parking" class="primary-button">
+                    <i class="fa-solid fa-plus"></i> New Booking
+                </a>
+            </div>
+
+            <div class="booking-summary-grid">
+                <div class="summary-card">
+                    <span>Total Bookings</span>
+                    <h2>12</h2>
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+                <div class="summary-card">
+                    <span>Upcoming</span>
+                    <h2>1</h2>
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="summary-card">
+                    <span>Completed</span>
+                    <h2>10</h2>
+                    <i class="fa-solid fa-check-circle"></i>
+                </div>
+                <div class="summary-card">
+                    <span>Cancelled</span>
+                    <h2>1</h2>
+                    <i class="fa-solid fa-ban"></i>
+                </div>
+            </div>
+
+            <div class="panel bookings-table-panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>All Bookings</h3>
+                        <p>Review your booking history</p>
+                    </div>
+                    <button class="filter-button"><i class="fa-solid fa-filter"></i> Filter</button>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>BOOKING ID</th>
+                                <th>PARKING LOCATION</th>
+                                <th>DATE & TIME</th>
+                                <th>SLOT</th>
+                                <th>AMOUNT</th>
+                                <th>STATUS</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>#PE-1024</strong></td>
+                                <td>
+                                    <strong>City Centre Parking</strong>
+                                    <span class="table-secondary">Sector 29, Gurgaon</span>
+                                </td>
+                                <td>Nov 29, 2026<span class="table-secondary">10:30 AM – 12:30 PM</span></td>
+                                <td>A-12</td>
+                                <td><strong>₹80</strong></td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td><button class="table-action">Details</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#PE-1023</strong></td>
+                                <td>
+                                    <strong>Metro Station Parking</strong>
+                                    <span class="table-secondary">Huda City Centre</span>
+                                </td>
+                                <td>Nov 28, 2026<span class="table-secondary">4:00 PM – 6:00 PM</span></td>
+                                <td>B-08</td>
+                                <td><strong>₹60</strong></td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td><button class="table-action">Details</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#PE-1022</strong></td>
+                                <td>
+                                    <strong>Business Hub Parking</strong>
+                                    <span class="table-secondary">Cyber City, Gurgaon</span>
+                                </td>
+                                <td>Dec 2, 2026<span class="table-secondary">9:00 AM – 11:00 AM</span></td>
+                                <td>C-15</td>
+                                <td><strong>₹120</strong></td>
+                                <td><span class="status-badge upcoming">Upcoming</span></td>
+                                <td><button class="table-action">Details</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#PE-1021</strong></td>
+                                <td>
+                                    <strong>Downtown Parking</strong>
+                                    <span class="table-secondary">MG Road, Gurgaon</span>
+                                </td>
+                                <td>Nov 26, 2026<span class="table-secondary">2:00 PM – 3:00 PM</span></td>
+                                <td>D-04</td>
+                                <td><strong>₹50</strong></td>
+                                <td><span class="status-badge cancelled">Cancelled</span></td>
+                                <td><button class="table-action">Details</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ================= PARKING LOTS ================= -->
+        <section class="page-section" id="parking-lots">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">PARKING MANAGEMENT</p>
+                    <h1>Parking Lots</h1>
+                    <p class="page-subtitle">Manage parking facilities and availability.</p>
+                </div>
+                <button class="primary-button">
+                    <i class="fa-solid fa-plus"></i> Add Parking Lot
+                </button>
+            </div>
+
+            <div class="lot-management-stats">
+                <div class="summary-card">
+                    <span>Total Parking Lots</span>
+                    <h2>6</h2>
+                </div>
+                <div class="summary-card">
+                    <span>Total Spaces</span>
+                    <h2>290</h2>
+                </div>
+                <div class="summary-card">
+                    <span>Occupied Spaces</span>
+                    <h2>193</h2>
+                </div>
+                <div class="summary-card">
+                    <span>Available Spaces</span>
+                    <h2>97</h2>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h3>All Parking Facilities</h3>
+                        <p>Parking lot inventory and status</p>
+                    </div>
+                    <div class="filter-buttons">
+                        <button class="filter-button"><i class="fa-solid fa-filter"></i> Filter</button>
+                        <button class="filter-button"><i class="fa-solid fa-download"></i> Export</button>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>LOT ID</th>
+                                <th>PARKING LOT</th>
+                                <th>TYPE</th>
+                                <th>CAPACITY</th>
+                                <th>OCCUPANCY</th>
+                                <th>PRICE/HR</th>
+                                <th>STATUS</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>PL-001</td>
+                                <td><strong>City Centre Parking</strong><span class="table-secondary">Sector 29, Gurgaon</span></td>
+                                <td>Commercial</td>
+                                <td>50</td>
+                                <td>
+                                    <div class="occupancy">
+                                        <div class="occupancy-bar"><span style="width:64%"></span></div>
+                                        <small>32 / 50</small>
+                                    </div>
+                                </td>
+                                <td>₹40</td>
+                                <td><span class="status-badge completed">Open</span></td>
+                                <td><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td>PL-002</td>
+                                <td><strong>Metro Station Parking</strong><span class="table-secondary">Huda City Centre</span></td>
+                                <td>Public</td>
+                                <td>35</td>
+                                <td>
+                                    <div class="occupancy">
+                                        <div class="occupancy-bar"><span style="width:66%"></span></div>
+                                        <small>23 / 35</small>
+                                    </div>
+                                </td>
+                                <td>₹30</td>
+                                <td><span class="status-badge completed">Open</span></td>
+                                <td><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td>PL-003</td>
+                                <td><strong>Business Hub Parking</strong><span class="table-secondary">Cyber City, Gurgaon</span></td>
+                                <td>Corporate</td>
+                                <td>80</td>
+                                <td>
+                                    <div class="occupancy">
+                                        <div class="occupancy-bar"><span style="width:69%"></span></div>
+                                        <small>55 / 80</small>
+                                    </div>
+                                </td>
+                                <td>₹60</td>
+                                <td><span class="status-badge completed">Open</span></td>
+                                <td><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td>PL-004</td>
+                                <td><strong>Downtown Parking</strong><span class="table-secondary">MG Road, Gurgaon</span></td>
+                                <td>Commercial</td>
+                                <td>25</td>
+                                <td>
+                                    <div class="occupancy">
+                                        <div class="occupancy-bar full-bar"><span style="width:100%"></span></div>
+                                        <small>25 / 25</small>
+                                    </div>
+                                </td>
+                                <td>₹50</td>
+                                <td><span class="status-badge cancelled">Full</span></td>
+                                <td><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td>PL-005</td>
+                                <td><strong>Green Plaza Parking</strong><span class="table-secondary">Sector 14, Gurgaon</span></td>
+                                <td>Public</td>
+                                <td>40</td>
+                                <td>
+                                    <div class="occupancy">
+                                        <div class="occupancy-bar"><span style="width:48%"></span></div>
+                                        <small>19 / 40</small>
+                                    </div>
+                                </td>
+                                <td>₹35</td>
+                                <td><span class="status-badge completed">Open</span></td>
+                                <td><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td>PL-006</td>
+                                <td><strong>Central Mall Parking</strong><span class="table-secondary">Sohna Road, Gurgaon</span></td>
+                                <td>Commercial</td>
+                                <td>60</td>
+                                <td>
+                                    <div class="occupancy">
+                                        <div class="occupancy-bar"><span style="width:65%"></span></div>
+                                        <small>39 / 60</small>
+                                    </div>
+                                </td>
+                                <td>₹45</td>
+                                <td><span class="status-badge completed">Open</span></td>
+                                <td><button class="table-action">Manage</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ================= SLOT BOOKING ================= -->
+        <section class="page-section" id="slot-booking">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">RESERVE YOUR SPACE</p>
+                    <h1>Book a Parking Slot</h1>
+                    <p class="page-subtitle">Select your preferred parking space.</p>
+                </div>
+            </div>
+
+            <div class="booking-layout">
+
+                <div class="panel slot-selection-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Select a Parking Slot</h3>
+                            <p>City Centre Parking · Sector 29</p>
+                        </div>
+                        <span class="status-badge completed">18 Available</span>
+                    </div>
+
+                    <div class="slot-legend">
+                        <span><i class="legend-box available"></i> Available</span>
+                        <span><i class="legend-box selected"></i> Selected</span>
+                        <span><i class="legend-box occupied"></i> Occupied</span>
+                    </div>
+
+                    <div class="parking-map">
+                        <div class="parking-row">
+                            <button class="parking-slot">A1</button>
+                            <button class="parking-slot occupied-slot">A2</button>
+                            <button class="parking-slot">A3</button>
+                            <button class="parking-slot">A4</button>
+                            <button class="parking-slot occupied-slot">A5</button>
+                            <button class="parking-slot">A6</button>
+                        </div>
+
+                        <div class="parking-driveway">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            DRIVEWAY
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </div>
+
+                        <div class="parking-row">
+                            <button class="parking-slot">B1</button>
+                            <button class="parking-slot">B2</button>
+                            <button class="parking-slot occupied-slot">B3</button>
+                            <button class="parking-slot">B4</button>
+                            <button class="parking-slot">B5</button>
+                            <button class="parking-slot occupied-slot">B6</button>
+                        </div>
+
+                        <div class="parking-row">
+                            <button class="parking-slot">C1</button>
+                            <button class="parking-slot occupied-slot">C2</button>
+                            <button class="parking-slot">C3</button>
+                            <button class="parking-slot">C4</button>
+                            <button class="parking-slot">C5</button>
+                            <button class="parking-slot">C6</button>
+                        </div>
+                    </div>
+
+                    <div class="slot-note">
+                        <i class="fa-solid fa-circle-info"></i>
+                        Select an available slot to continue.
+                    </div>
+                </div>
+
+                <div class="panel booking-form-panel">
+                    <h3>Booking Details</h3>
+                    <p class="panel-description">Complete your parking reservation.</p>
+
+                    <form class="booking-form">
+
+                        <div class="form-group">
+                            <label>Parking Location</label>
+                            <select>
+                                <option>City Centre Parking</option>
+                                <option>Metro Station Parking</option>
+                                <option>Business Hub Parking</option>
+                                <option>Downtown Parking</option>
+                                <option>Green Plaza Parking</option>
+                                <option>Central Mall Parking</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Vehicle Type</label>
+                            <select>
+                                <option>Car</option>
+                                <option>Bike</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Vehicle Number</label>
+                            <input type="text" placeholder="e.g. HR26AB1234">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Arrival Date</label>
+                                <input type="date">
+                            </div>
+                            <div class="form-group">
+                                <label>Arrival Time</label>
+                                <input type="time">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Duration</label>
+                            <select>
+                                <option>1 Hour</option>
+                                <option>2 Hours</option>
+                                <option>3 Hours</option>
+                                <option>4 Hours</option>
+                                <option>5 Hours</option>
+                                <option>6 Hours</option>
+                            </select>
+                        </div>
+
+                        <div class="booking-price-details">
+                            <div><span>Parking Fee</span><strong>₹40/hour</strong></div>
+                            <div><span>Duration</span><strong>2 Hours</strong></div>
+                            <div class="total-price"><span>Total Amount</span><strong>₹80</strong></div>
+                        </div>
+
+                        <button type="button" class="primary-button full-button">
+                            <i class="fa-solid fa-lock"></i> Confirm Booking
+                        </button>
+
+                        <p class="secure-note">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            Secure booking with ParkEasy
+                        </p>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= PROFILE ================= -->
+        <section class="page-section" id="profile">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">ACCOUNT MANAGEMENT</p>
+                    <h1>My Profile</h1>
+                    <p class="page-subtitle">Manage your personal information and vehicles.</p>
+                </div>
+            </div>
+
+            <div class="profile-layout">
+
+                <div class="panel profile-card">
+                    <div class="profile-cover"></div>
+                    <div class="profile-avatar-large">AJ</div>
+
+                    <h2>Atishay Jain</h2>
+                    <p>ParkEasy Driver</p>
+
+                    <span class="profile-member-badge">
+                        <i class="fa-solid fa-circle-check"></i> Verified Driver
+                    </span>
+
+                    <div class="profile-stats">
+                        <div>
+                            <strong>12</strong>
+                            <span>Bookings</span>
+                        </div>
+                        <div>
+                            <strong>4.9</strong>
+                            <span>Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel profile-details-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Personal Information</h3>
+                            <p>Update your personal details</p>
+                        </div>
+                        <button class="secondary-button"><i class="fa-solid fa-pen"></i> Edit</button>
+                    </div>
+
+                    <form class="profile-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" value="Atishay Jain">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" value="atijain70410@gmail.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" value="+91 98765 43210">
+                            </div>
+                            <div class="form-group">
+                                <label>Account Type</label>
+                                <input type="text" value="Driver Account" readonly>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Address</label>
+                            <input type="text" placeholder="Enter your address">
+                        </div>
+
+                        <button type="button" class="primary-button">
+                            <i class="fa-solid fa-save"></i> Save Changes
+                        </button>
+                    </form>
+                </div>
+
+                <div class="panel vehicle-panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>My Vehicles</h3>
+                            <p>Vehicles registered with ParkEasy</p>
+                        </div>
+                        <button class="secondary-button"><i class="fa-solid fa-plus"></i> Add Vehicle</button>
+                    </div>
+
+                    <div class="vehicle-card">
+                        <div class="vehicle-icon">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <div class="vehicle-details">
+                            <strong>Personal Car</strong>
+                            <span>HR26AB1234</span>
+                            <small>Four Wheeler</small>
+                        </div>
+                        <span class="vehicle-default">Default</span>
+                        <button class="icon-button"><i class="fa-solid fa-ellipsis"></i></button>
+                    </div>
+
+                    <div class="vehicle-card">
+                        <div class="vehicle-icon sand-icon">
+                            <i class="fa-solid fa-motorcycle"></i>
+                        </div>
+                        <div class="vehicle-details">
+                            <strong>Personal Bike</strong>
+                            <span>HR26XY5678</span>
+                            <small>Two Wheeler</small>
+                        </div>
+                        <button class="icon-button"><i class="fa-solid fa-ellipsis"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= SETTINGS ================= -->
+        <section class="page-section" id="settings">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">PREFERENCES</p>
+                    <h1>Settings</h1>
+                    <p class="page-subtitle">Customize your ParkEasy experience.</p>
+                </div>
+            </div>
+
+            <div class="settings-layout">
+
+                <div class="panel settings-panel">
+                    <div class="settings-section-heading">
+                        <div class="settings-icon teal-icon">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div>
+                            <h3>Account Settings</h3>
+                            <p>Manage account and security preferences</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Personal Information</strong>
+                            <span>Update your name, email and contact details</span>
+                        </div>
+                        <a href="#profile" class="text-link">Manage <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Password & Security</strong>
+                            <span>Manage your password and account security</span>
+                        </div>
+                        <button class="settings-action">Manage <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="panel settings-panel">
+                    <div class="settings-section-heading">
+                        <div class="settings-icon sand-icon">
+                            <i class="fa-solid fa-bell"></i>
+                        </div>
+                        <div>
+                            <h3>Notifications</h3>
+                            <p>Choose which notifications you receive</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Booking Notifications</strong>
+                            <span>Booking confirmations and updates</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Parking Reminders</strong>
+                            <span>Reminders before your parking session ends</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span></span>
+                        </label>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Promotional Notifications</strong>
+                            <span>Offers, discounts and special deals</span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="panel settings-panel">
+                    <div class="settings-section-heading">
+                        <div class="settings-icon purple-icon">
+                            <i class="fa-solid fa-sliders"></i>
+                        </div>
+                        <div>
+                            <h3>Preferences</h3>
+                            <p>Personalize how you use ParkEasy</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Default Vehicle</strong>
+                            <span>Choose your default vehicle for bookings</span>
+                        </div>
+                        <select class="settings-select">
+                            <option>Personal Car</option>
+                            <option>Personal Bike</option>
+                        </select>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Preferred Payment</strong>
+                            <span>Default payment method</span>
+                        </div>
+                        <select class="settings-select">
+                            <option>UPI</option>
+                            <option>Credit Card</option>
+                            <option>Debit Card</option>
+                            <option>Cash</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="panel settings-panel danger-panel">
+                    <div class="settings-section-heading">
+                        <div class="settings-icon red-icon">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <div>
+                            <h3>Account Actions</h3>
+                            <p>Manage your account access</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-item">
+                        <div>
+                            <strong>Log Out</strong>
+                            <span>Sign out from your ParkEasy account</span>
+                        </div>
+                        <a href="login.html" class="danger-button">Log Out</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="app-footer">
+            <span>© 2026 ParkEasy. Smart parking made simple.</span>
+            <div>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Support</a>
+            </div>
+        </footer>
+
+    </main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/parking-api.js"></script>
+<script src="js/booking-api.js"></script>
+<script src="js/dashboard-api.js"></script>
+<script src="js/session.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
